@@ -1,0 +1,6 @@
+{
+  "name": "Gerak Dasar Lokomotor 3D",
+  "description": "Media pembelajaran interaktif 3D gerak dasar lokomotor PJOK kelas 1 SD dengan karakter animasi, alat peraga lapangan, dan kuis tebak gerak.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
